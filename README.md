@@ -2,6 +2,10 @@
 
 A React storefront backed by a Spring Boot API and PostgreSQL. Customers can browse products and check their orders. Admins manage the catalogue and review incoming orders.
 
+![Product catalogue showing available and out-of-stock items](docs/preview.png)
+
+*Storefront preview using sample stock levels and the product images included in this repository.*
+
 ## Follow an order
 
 1. Choose an in-stock product and add it to your cart.
