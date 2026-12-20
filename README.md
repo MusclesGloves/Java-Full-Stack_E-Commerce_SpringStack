@@ -1,15 +1,20 @@
-# 🛒 SpringStack – Full Stack E-Commerce Application
+# SpringStack
 
-SpringStack is a production-ready full-stack e-commerce web application built with **Java Spring Boot (Backend)** and **React + Vite (Frontend)**.  
-It supports secure JWT-based authentication, role-based authorization (User/Admin), optimized image handling, cart & checkout, and mock/Razorpay-integrated payment flow.  
-The application is fully deployable using **Render (Backend)** and **Vercel (Frontend)**.
+A React storefront backed by a Spring Boot API and PostgreSQL. Customers can browse products and check their orders. Admins manage the catalogue and review incoming orders.
 
----
+## Follow an order
 
-## 🌍 Live Deployed Links
+1. Choose an in-stock product and add it to your cart.
+2. Change the quantity and check how the cart handles stock limits.
+3. Use the mock payment option in a local test environment.
+4. Open My Orders to see the result. An admin can check the same purchase in the orders view.
+
+[Demo notes](DEMO-NOTES.md) · [Checkout code](backend/src/main/java/com/stack/spring/payment/controller/CheckoutController.java)
+
+## Live demo
 
 ### 🔗 Frontend (Vercel)
-https://java-full-stack-e-commerce-spring-stack-cofob8uki.vercel.app
+https://java-full-stack-e-commerce-spring-s.vercel.app
 
 ### 🔗 Backend API (Render)
 https://java-full-stack-e-commerce-springstack.onrender.com
@@ -17,7 +22,7 @@ https://java-full-stack-e-commerce-springstack.onrender.com
 ### 🔗 API Base URL
 https://java-full-stack-e-commerce-springstack.onrender.com/api
 
-> ⚠️ Note: Backend is hosted on Render free tier and may take 30–60 seconds to wake up after inactivity.
+> ⚠️ Note: Backend is hosted on Render free tier and may take 30 to 60 seconds to wake up after inactivity.
 
 ---
 
@@ -97,8 +102,10 @@ https://java-full-stack-e-commerce-springstack.onrender.com/api
 
 ### 1️⃣ Backend (Spring Boot)
 
-cd SpringBoot (BACK-END)
+```sh
+cd backend
 mvn spring-boot:run
+```
 
 Configure `application.properties`:
 
@@ -117,9 +124,11 @@ export APP_JWT_SECRET=your-production-secret
 
 ### 2️⃣ Frontend (React + Vite)
 
-cd ReactJS (FRONT-END)/react-ui-for-course-main/ecom-frontend-5-main
+```sh
+cd frontend/react-ui-for-course-main/ecom-frontend-5-main
 npm install
 npm run dev
+```
 
 Create `.env` file:
 
@@ -157,44 +166,12 @@ VITE_API_BASE_URL=https://your-backend.onrender.com/api
 
 ---
 
-## 📸 Screenshots
+## Project structure
 
-### 🔐 Authentication
-(Login & Register screenshots)
-
-### 🏠 Home & Product Catalog
-(Product browsing & filtering screenshots)
-
-### 🛒 Cart & Checkout
-(Cart screenshot)
-
-### 🛠️ Admin Features
-(Admin dashboard screenshots)
-
-### 👤 User Features
-(My Orders screenshot)
-
----
-
-## 📂 Project Structure
-
-E-Commerce (JAVA FULL STACK - FINAL)/
-├─ SpringBoot (BACK-END)/
-│  ├─ controller/
-│  ├─ service/
-│  ├─ repository/
-│  ├─ model/
-│  ├─ security/
-│  └─ config/
-│
-├─ ReactJS (FRONT-END)/
-│  └─ react-ui-for-course-main/ecom-frontend-5-main/
-│     ├─ components/
-│     ├─ Context/
-│     ├─ axios.jsx
-│     └─ pages/
-
----
+- [Spring Boot API](backend)
+- [React storefront](frontend/react-ui-for-course-main/ecom-frontend-5-main)
+- [Product catalogue](frontend/react-ui-for-course-main/ecom-frontend-5-main/src/components/Home.jsx)
+- [Order history](frontend/react-ui-for-course-main/ecom-frontend-5-main/src/components/MyOrders.jsx)
 
 ## 🛠️ Roadmap
 
